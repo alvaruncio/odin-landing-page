@@ -1,0 +1,183 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto&display=swap');
+
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    font-family: "Roboto", sans-serif;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+
+.header, .footer{
+    background-color: #1F2937;
+    padding: 8px;
+}
+
+
+.header{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.footer{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+}
+
+.logo{
+    font-size: 24px;
+    color: #F9FAF8;
+}
+
+.links{
+    display: flex;
+    gap: 16px;
+}
+
+.awesome-container{
+    padding: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #1F2937;
+    gap: 32px;
+    flex: 1;
+}
+
+.left-side{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    flex: 1;
+    gap: 16px;
+}
+
+.title-awesome{
+    font-size: 48px;
+    font-weight: 900;
+    color: #F9FAF8;
+}
+
+.img-container{
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+.random-container{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 16px;
+}
+
+.cards-container{
+    display: flex;
+    gap: 16px;
+}
+
+.card{
+    padding: 28px;
+}
+
+
+
+.quote{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #E5E7EB;
+    padding: 16px;
+}
+
+.quote-content{
+    display: flex;
+    flex-direction: column;
+    align-items: end;
+}
+
+.quote-text{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 36px;
+    color: #1F2937;
+    font-weight: 300;
+}
+
+.quote-text blockquote{
+    max-width: 800px;
+}
+
+.quote-writer{
+    font-weight: bold;
+}
+
+
+
+
+.call-to-action-container{
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 16px;
+}
+
+
+.modal{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 64px;
+    background-color: #3882f6;
+    padding: 16px;
+}
+
+
+
+
+.placeholder{
+    background-color: #6d747d;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 200px;
+}
+
+a{
+    text-decoration: none;
+    color: #E5E7EB;
+    font-size: 18px;
+}
+
+ul{
+    list-style-type: none;
+}
+
+button{
+    padding: 12px;
+    border-radius: 12%;
+    background-color: #3882F6;
+    border-color: white;
+    color: white;
+    font-weight: 600;
+}
